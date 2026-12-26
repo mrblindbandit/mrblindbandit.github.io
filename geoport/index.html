@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install GeoPort 5.3</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background: #0b0d12;
+      color: #f5f7fb;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 520px;
+      margin: 32px auto;
+      background: #141923;
+      border: 1px solid #263042;
+      border-radius: 18px;
+      padding: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; }
+    p { color: #c7d0e0; margin: 0 0 16px; }
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+      padding: 16px 20px;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-decoration: none;
+      margin: 12px 0;
+    }
+    .btn-primary {
+      background: #2e6cf6;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: #1f2737;
+      color: #e6ecf8;
+      border: 1px solid #33415a;
+    }
+    ul, ol { color: #c7d0e0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { color: #9ec0ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>GeoPort 5.3 (Build 001)</h1>
+    <p>Signed Ad Hoc for the iPhone 17 Pro Max with the Apple Distribution certificate, valid until October 2027. GeoPort 5.3 supports iOS 16 through 27 and later. The app is in English by default and has a language picker in Settings.</p>
+    <p>GeoPort is free to use with limits: free sessions are timed (about 15 minutes each) and there is a daily teleport cap (the site says 5 teleports per day). The analog joystick, scheduled route playback, and unlimited use need the paid GeoPort PRO pass.</p>
+
+    <a class="btn btn-primary" href="itms-services://?action=download-manifest&amp;url=https://mrblindbandit.github.io/geoport/manifest.xml">
+      Install GeoPort 5.3 on iPhone
+    </a>
+
+    <a class="btn btn-secondary" href="https://github.com/mrblindbandit/mrblindbandit.github.io/releases/download/geoport-5.3/GeoPort-5.3-signed.ipa">
+      Download Signed IPA Directly
+    </a>
+
+    <h2>Install Notes</h2>
+    <ul>
+      <li>Open this page in <strong>Safari</strong> on your iPhone 17 Pro Max, tap <strong>Install GeoPort 5.3 on iPhone</strong>, then tap <strong>Install</strong> on the iOS prompt.</li>
+      <li>Developer Mode must be on: Settings, Privacy &amp; Security, Developer Mode.</li>
+    </ul>
+
+    <h2>First Run</h2>
+    <ol>
+      <li>Turn on your 10.7.0.1 loopback VPN, the same one you use with StikDebug, or the WireGuard GeoPort-Loopback tunnel. Leave it on.</li>
+      <li>Open GeoPort and allow Local Network and Location when asked. For the location to hold with the screen locked, set Settings, Apps, GeoPort, Location to Always.</li>
+      <li>Pair once. On iOS 27, in GeoPort's First-Time Setup tap Start On-Device Pairing, then go to Settings, Privacy &amp; Security, Developer Mode, and tap GeoPort under Pair with Host. Enter the 6-digit code GeoPort shows. Or tap Import SideStore Pairing File and pick your existing pairing file.</li>
+      <li>Check that the status at the top reads READY (10.7.0.1).</li>
+      <li>To teleport: search for a place or tap the map, then tap Teleport Now. To go back to your real location, tap the red Restore GPS button.</li>
+      <li>Routes: open the Route tab, tap Create Route and tap stops on the map, or use Street Route to Pin and choose Walk, Bike, or Drive, or tap Import GPX. Set the speed range in km/h or mph, up to 500 km/h, then start playback. Loop mode repeats the route.</li>
+      <li>Joystick: the analog joystick and heading lock are PRO features. The free compass D-pad on the right edge of the map nudges your position 5, 15, 50, or 200 meters.</li>
+      <li>If you see a connection error on cellular data, keep the loopback VPN on, turn Airplane Mode on for about 3 seconds, then turn it off.</li>
+    </ol>
+  </main>
+</body>
+</html>
