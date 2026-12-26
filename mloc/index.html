@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install MLoc 1.4</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background: #0b0d12;
+      color: #f5f7fb;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 520px;
+      margin: 32px auto;
+      background: #141923;
+      border: 1px solid #263042;
+      border-radius: 18px;
+      padding: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; }
+    p { color: #c7d0e0; margin: 0 0 16px; }
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+      padding: 16px 20px;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-decoration: none;
+      margin: 12px 0;
+    }
+    .btn-primary {
+      background: #2e6cf6;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: #1f2737;
+      color: #e6ecf8;
+      border: 1px solid #33415a;
+    }
+    ul, ol { color: #c7d0e0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code { color: #9ec0ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MLoc 1.4</h1>
+    <p>Signed Ad Hoc for Kaeleb's iPhone 17 Pro Max (main app plus the WlocTunnel local tunnel and Live Activity extensions, valid until October 2027). Works on iOS 26.0 through 27.3.</p>
+
+    <a class="btn btn-primary" href="itms-services://?action=download-manifest&amp;url=https://mrblindbandit.github.io/mloc/manifest.xml">
+      Install MLoc 1.4 on iPhone
+    </a>
+
+    <a class="btn btn-secondary" href="https://github.com/mrblindbandit/mrblindbandit.github.io/releases/download/mloc-1.4/MLoc-1.4-signed.ipa">
+      Download Signed IPA Directly (10 MB)
+    </a>
+
+    <h2>Install Notes</h2>
+    <ul>
+      <li>Open this page in <strong>Safari</strong> on your iPhone 17 Pro Max, tap <strong>Install MLoc 1.4 on iPhone</strong>, then tap <strong>Install</strong> on the iOS prompt.</li>
+      <li>If iOS blocks opening the app, enable <strong>Developer Mode</strong> in Settings &gt; Privacy &amp; Security &gt; Developer Mode and restart.</li>
+    </ul>
+
+    <h2>First Run</h2>
+    <ol>
+      <li>Open MLoc and allow Location access when asked.</li>
+      <li>In MLoc, open Settings, then About or Connection Status, and confirm WLOC shows as available.</li>
+      <li>On the map, pick a spot or search for a place.</li>
+      <li>Tap <strong>Start location simulation</strong>. The first time, iOS asks to add a VPN configuration. Tap Allow and authenticate. A VPN icon then appears in the status bar.</li>
+      <li>Watch the bottom card: it says it is waiting for the system to adopt the simulated location, then turns green when the simulated location is active. If the system keeps an old cached location, MLoc refreshes it in the background by itself.</li>
+      <li>Open Apple Maps to check the blue dot.</li>
+      <li>Routes, GPX files, loops, and the joystick all use this same tunnel. Stop the simulation and MLoc switches back to your real location automatically.</li>
+    </ol>
+  </main>
+</body>
+</html>
