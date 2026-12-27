@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Install crate 0.2.1</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      background: #0b0d12;
+      color: #f5f7fb;
+      line-height: 1.5;
+    }
+    main {
+      max-width: 520px;
+      margin: 32px auto;
+      background: #141923;
+      border: 1px solid #263042;
+      border-radius: 18px;
+      padding: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; }
+    p { color: #c7d0e0; margin: 0 0 16px; }
+    .btn {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      text-align: center;
+      padding: 16px 20px;
+      border-radius: 12px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-decoration: none;
+      margin: 12px 0;
+    }
+    .btn-primary { background: #2e6cf6; color: #ffffff; }
+    .btn-secondary { background: #1f2737; color: #e6ecf8; border: 1px solid #33415a; }
+    ul, ol { color: #c7d0e0; padding-left: 20px; }
+    li { margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>crate 0.2.1</h1>
+    <p>crate 0.2.1 runs full arm64 Linux desktops on the iPhone and iPad. It is signed with a development profile for Kaeleb's iPhone 17 Pro Max and iPad mini 8, including the built-in crate JIT Helper, so JIT can turn on. The signing is valid until December 27, 2027. The app interface is in English.</p>
+    <a class="btn btn-primary" href="itms-services://?action=download-manifest&amp;url=https://mrblindbandit.github.io/crate/manifest.xml">Install crate on iPhone or iPad</a>
+    <a class="btn btn-secondary" href="https://github.com/mrblindbandit/mrblindbandit.github.io/releases/download/crate-0.2.1/Crate-0.2.1-dev-signed.ipa">Download Signed IPA Directly (16 MB)</a>
+    <h2>Install Notes</h2>
+    <ul>
+      <li>Open this page in Safari on the iPhone 17 Pro Max or the iPad mini 8, tap Install crate on iPhone or iPad, then tap Install.</li>
+      <li>If iOS blocks the app, turn on Developer Mode in Settings, Privacy and Security, Developer Mode, and restart.</li>
+      <li>JIT is required. In crate Settings, use the built-in StikJIT helper with LocalDevVPN, or use StikDebug. If StikDebug asks for a script, choose legacy.js.</li>
+      <li>Open the Install tab, pick Ubuntu, Debian, or Arch Linux ARM, choose a memory size, and tap Install. Keep crate open while the image downloads.</li>
+      <li>This build is signed with get-task-allow on, so a debugger can attach. Increased Memory Limit and Extended Virtual Addressing are not on this profile, so pick a smaller VM memory size if a large one fails. Settings, Memory shows the limit iOS gave crate.</li>
+    </ul>
+    <p>Source: <a href="https://github.com/oneamendez/crate-ios">github.com/oneamendez/crate-ios</a> (MPL-2.0).</p>
+  </main>
+</body>
+</html>
