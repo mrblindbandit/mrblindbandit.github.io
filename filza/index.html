@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Install FilzaJailed27 3.3</title>
+  <title>Install FilzaJailed27 3.9.1</title>
   <style>
     :root { color-scheme: dark; }
     body {
@@ -44,16 +44,16 @@
 </head>
 <body>
   <main>
-    <h1>FilzaJailed27 3.3</h1>
-    <p>Filza 5.0.1, signed Ad Hoc for Kaeleb's iPhone 17 Pro Max. The signing certificate and profile are valid until October 12, 2027. The app interface includes English.</p>
+    <h1>FilzaJailed27 3.9.1</h1>
+    <p>Filza 5.0.1 (FilzaJailed27 3.9.1), signed Ad Hoc for Kaeleb's iPhone 17 Pro Max and iPad mini 8, and Derrick's iPhone 15. The signing certificate and profile are valid until October 12, 2027. The app interface includes English.</p>
     <a class="btn btn-primary" href="itms-services://?action=download-manifest&amp;url=https://mrblindbandit.github.io/filza/manifest.xml">Install Filza on iPhone</a>
-    <a class="btn btn-secondary" href="https://github.com/mrblindbandit/mrblindbandit.github.io/releases/download/filza-jailed27-3.3/FilzaJailed27-3.3-signed.ipa">Download Signed IPA Directly (46 MB)</a>
+    <a class="btn btn-secondary" href="https://github.com/mrblindbandit/mrblindbandit.github.io/releases/download/filza-jailed27-3.9.1/FilzaJailed27-3.9.1-signed.ipa">Download Signed IPA Directly (20 MB)</a>
     <h2>Install Notes</h2>
     <ul>
-      <li>Open this page in Safari on the iPhone 17 Pro Max, tap Install Filza on iPhone, then tap Install.</li>
+      <li>Open this page in Safari on the device, tap Install Filza on iPhone, then tap Install.</li>
       <li>If iOS blocks the app, turn on Developer Mode in Settings, Privacy and Security, Developer Mode, and restart.</li>
-      <li>Upstream release 3.3 lists a fix for iPhone 17 Pro Max. The project says it supports iOS 27.0 through 27.2.1 on A13 through A20 Pro.</li>
-      <li>This build runs a kernel exploit when Filza opens. It can restart the phone. If it fails more than once, reboot, wait about two minutes after unlocking, then open Filza again.</li>
+      <li>Upstream release 3.9.1 adds a safety fix: if Filza was closed while it was working on the kernel, opening it again could restart the device. Filza now asks for a restart instead of starting a new kernel session.</li>
+      <li>This build runs a kernel exploit when Filza opens. It can restart the device. If it fails more than once, reboot, wait about two minutes after unlocking, then open Filza again.</li>
     </ul>
     <p>Source for the injected tweak: <a href="https://github.com/34306/FilzaJailed27">github.com/34306/FilzaJailed27</a> (GPL-3.0).</p>
   </main>
